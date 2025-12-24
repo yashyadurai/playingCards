@@ -1,0 +1,59 @@
+*{
+    box-sizing:border-box;
+}
+
+body {
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color:#d8bfd8;
+}
+#playing-cards{
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    width: fit-content;
+    height: fit-content;
+    flex-wrap: wrap;
+    background-color:#d8bfd8;
+    gap: 20px;
+}
+.card{
+    display: flex;
+    justify-content: space-between;
+    width: 15rem;
+    height: 300px;
+    border: solid black 1.2px;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 1px 1px 2px black;
+    padding-left:2px;
+    font-size: xx-large;
+}
+.left{
+    display: flex;
+    align-self: flex-start;
+    flex-direction: column;
+
+}
+.middle{
+    display: flex;
+    align-self: center;
+    flex-direction: column;
+    scale: 2.3;
+}
+.right{
+    display: flex;
+    align-self: flex-end;
+    flex-direction: column;
+    margin: 0;
+    padding: 0;
+}
+.red{
+    color: red;
+}
+.rotate{
+    transform: rotate(180deg);
+}
